@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfólio - Davi Riehm</title>
+  <style>
+    /* Paleta suave roxa */
+    :root {
+      --roxo-claro: #d4c2fc;
+      --roxo-medio: #a88eea;
+      --roxo-escuro: #7159c1;
+      --branco: #ffffff;
+      --cinza: #f5f5f5;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background-color: var(--cinza);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--roxo-claro);
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--roxo-escuro);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    section {
+      padding: 2rem 10%;
+      background-color: var(--branco);
+      margin: 1rem auto;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(113, 89, 193, 0.1);
+    }
+
+    section h2 {
+      color: var(--roxo-escuro);
+      margin-bottom: 1rem;
+    }
+
+    /* Estilo para a seção "Sobre Mim" com foto */
+    .about-container {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .about-photo {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .about-container p {
+      flex: 1;
+      color: #444;
+    }
+
+    .projects .project {
+      display: flex;
+      flex-direction: column;
+      background-color: #f3efff;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(113, 89, 193, 0.15);
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      border-left: 6px solid var(--roxo-medio);
+      transition: transform 0.2s ease;
+    }
+
+    .projects .project:hover {
+      transform: scale(1.02);
+    }
+
+    .projects .project h3 {
+      color: var(--roxo-escuro);
+      margin-bottom: 0.5rem;
+    }
+
+    .projects .project p {
+      margin-bottom: 1rem;
+      color: #444;
+    }
+
+    .project-images {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .project-images img {
+      width: calc(50% - 0.5rem);
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      object-fit: cover;
+    }
+
+    @media (max-width: 600px) {
+      .project-images img {
+        width: 100%;
+      }
+    }
+
+    .contact a {
+      color: var(--roxo-escuro);
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: var(--roxo-medio);
+      color: white;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Davi Riehm</h1>
+    <p>Desenvolvedor de Jogos Digitais</p>
+  </header>
+
+  <section class="about">
+    <h2>Sobre Mim</h2>
+    <div class="about-container">
+      <img src="minha foto.jpg" alt="Foto de Davi Riehm" class="about-photo" />
+      <p>Sou um garoto curioso que entrou para o mercado de jogos digitais com interesse em desenvolver jogos e usar a parte criativa para gerar projetos novos.</p>
+    </div>
+  </section>
+
+  <section class="projects">
+    <h2>Projetos</h2>
+
+    <div class="project">
+      <h3>Forgotten</h3>
+      <p>
+        Num futuro pós-2060, a humanidade enfrenta uma doença degenerativa que causa, entre outros efeitos, nascimentos prematuros. Para combatê-la, agentes especiais chamados Kammerjäger são enviados em nanorrobôs para dentro do sistema imunológico dos doentes, que são mantidos isolados em cápsulas. O objetivo é conter a infeção e extrair uma substância vital (CPH4) de recém-nascidos, que é usada para curar adultos.
+        Minha participação foi fazendo os balões de fala e ajustes de iluminação das imagens.
+      </p>
+      <div class="project-images">
+        <img src="pag 1.png" alt="Imagem do Projeto Forgotten - Parte 1" />
+        <img src="Pag2.png" alt="Imagem do Projeto Forgotten - Parte 2" />
+        <img src="Rascunho 1.png" alt="Imagem do Projeto Forgotten - Parte 3" />
+        <img src="Rascunhos 2.png" alt="Imagem do Projeto Forgotten - Parte 4" />
+        <img src=".png" alt="Imagem do Projeto Forgotten - Parte 4" />
+      </div>
+    </div>
+
+    <div class="project">
+      <h3>CoxinhaXChocolate</h3>
+      <p>CoxinhaXChocolate é um jogo criado do zero a partir de um trabalho onde tínhamos que desenvolver um jogo 2D. O jogo se passa em um mundo doce e a coxinha deve enfrentar os inimigos doces para enfrentar o monstro gigante de doce com sua arma de catupiry. Meu trabalho foi fazendo o código do jogo e testando como estava o jogo.</p>
+      <div class="project-images">
+        <img src="intro.png" alt="Imagem do Projeto CoxinhaXChocolate" />
+        <img src="controles.png" alt="Imagem do Projeto CoxinhaXChocolate" />
+        <img src="image.png" alt="Imagem do Projeto CoxinhaXChocolate" />
+        <img src="entrada.png" alt="Imagem do Projeto CoxinhaXChocolate" />
+        <img src="luta.png" alt="Imagem do Projeto CoxinhaXChocolate" />
+      </div>
+    </div>
+
+    <div class="project">
+      <h3>Somniphobia</h3>
+      <p>Somniphobia é um jogo de terror onde foi solicitado um simulador em 3D e fizemos um simulador de terror com graficos baixos inspirados nos jogos de ps1 dos anos. Meu trabalho foi testando o projeto e ajudando nas artes do jogo.</p>
+      <div class="project-images">
+        <img src="image copy.png" alt="Imagem do Projeto Somniphobia" />
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Contato</h2>
+    <p>Email: davi.riehm@gmail.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 - Davi Riehm</p>
+  </footer>
+</body>
+</html>
